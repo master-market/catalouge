@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Master Market Limited - Premium B2B Product Catalog</title>
+    <meta name="description" content="Professional food packaging solutions for restaurants, catering and food service businesses. Premium containers, eco-friendly bagasse products, industrial supplies.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>Master Market Limited</h1>
+                    <p>Premium Food Packaging Solutions</p>
+                </div>
+                <div class="header-actions">
+                    <div class="search-container">
+                        <input type="text" id="searchInput" class="form-control" placeholder="Search products..." aria-label="Search products">
+                        <button id="searchBtn" class="btn btn--primary">Search</button>
+                    </div>
+                    <button id="inquiryBtn" class="btn btn--outline" aria-label="View inquiry list">
+                        <span id="inquiryCount">0</span> Inquiry List
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Category Grid View -->
+        <section id="categoryView" class="category-view active">
+            <div class="container">
+                <div class="view-header">
+                    <h2>Professional Product Categories</h2>
+                    <p>Explore our comprehensive range of premium packaging solutions designed for commercial food service operations</p>
+                </div>
+                <div class="category-grid">
+                    <div class="category-card" data-category="Food Containers" role="button" tabindex="0" aria-label="View Food Containers category">
+                        <div class="category-image food-containers" role="img" aria-label="Clear plastic takeaway containers with secure lids"></div>
+                        <div class="category-info">
+                            <h3>Food Containers</h3>
+                            <p>Premium clear and black containers for professional food service with secure lids and microwave-safe construction</p>
+                            <div class="category-meta">
+                                <span class="product-count">7 products</span>
+                                <span class="price-range">£20 - £50</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="category-card eco" data-category="Bagasse Eco-Friendly" role="button" tabindex="0" aria-label="View Bagasse Eco-Friendly category">
+                        <div class="category-image bagasse" role="img" aria-label="White bagasse plates and bowls made from sugarcane fiber"></div>
+                        <div class="category-info">
+                            <h3>Bagasse Eco-Friendly</h3>
+                            <p>100% biodegradable and compostable packaging made from sugarcane fiber - the sustainable choice for eco-conscious businesses</p>
+                            <div class="category-meta">
+                                <span class="product-count">7 products</span>
+                                <span class="price-range">£17 - £38</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="category-card" data-category="Industrial Towels" role="button" tabindex="0" aria-label="View Industrial Towels category">
+                        <div class="category-image towels" role="img" aria-label="Blue industrial centrefeed towel rolls for commercial use"></div>
+                        <div class="category-info">
+                            <h3>Industrial Towels</h3>
+                            <p>High-quality centrefeed towel rolls for commercial hygiene needs with superior absorbency and cost efficiency</p>
+                            <div class="category-meta">
+                                <span class="product-count">4 products</span>
+                                <span class="price-range">£5.50 - £10</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="category-card" data-category="Foil Trays" role="button" tabindex="0" aria-label="View Foil Trays category">
+                        <div class="category-image foil-trays" role="img" aria-label="Premium aluminum foil trays for hot food service"></div>
+                        <div class="category-info">
+                            <h3>Foil Trays</h3>
+                            <p>Premium aluminum foil trays perfect for hot food service and catering with heat-resistant properties</p>
+                            <div class="category-meta">
+                                <span class="product-count">4 products</span>
+                                <span class="price-range">£30 - £35</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="category-card" data-category="Sauce Cups" role="button" tabindex="0" aria-label="View Sauce Cups category">
+                        <div class="category-image sauce-cups" role="img" aria-label="Clear plastic sauce containers with hinged lids for portion control"></div>
+                        <div class="category-info">
+                            <h3>Sauce Cups</h3>
+                            <p>Convenient portion control containers with secure hinge lids for sauces, dressings and condiments</p>
+                            <div class="category-meta">
+                                <span class="product-count">3 products</span>
+                                <span class="price-range">£18 - £40</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="category-card" data-category="Paper Bags" role="button" tabindex="0" aria-label="View Paper Bags category">
+                        <div class="category-image paper-bags" role="img" aria-label="Brown kraft paper bags with handles for takeaway and retail"></div>
+                        <div class="category-info">
+                            <h3>Paper Bags</h3>
+                            <p>Eco-friendly kraft paper bags for takeaway and retail use with sturdy construction and professional appearance</p>
+                            <div class="category-meta">
+                                <span class="product-count">3 products</span>
+                                <span class="price-range">£22</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Grid View -->
+        <section id="productView" class="product-view">
+            <div class="container">
+                <div class="view-header">
+                    <button id="backToCategories" class="btn btn--outline">← Back to Categories</button>
+                    <div class="category-title">
+                        <h2 id="categoryTitle">Products</h2>
+                        <p id="categoryDescription">Browse our selection of premium products</p>
+                    </div>
+                </div>
+                <div id="productGrid" class="product-grid">
+                    <!-- Products will be dynamically inserted here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Search Results View -->
+        <section id="searchView" class="search-view">
+            <div class="container">
+                <div class="view-header">
+                    <button id="backFromSearch" class="btn btn--outline">← Back to Categories</button>
+                    <div class="search-title">
+                        <h2 id="searchTitle">Search Results</h2>
+                        <p id="searchDescription">Found products matching your search</p>
+                    </div>
+                </div>
+                <div id="searchResults" class="product-grid">
+                    <!-- Search results will be dynamically inserted here -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Product Detail Modal -->
+    <div id="productModal" class="modal hidden" role="dialog" aria-labelledby="modalProductName" aria-describedby="modalProductDescription">
+        <div class="modal-overlay">
+            <div class="modal-content">
+                <button class="modal-close" id="closeModal" aria-label="Close product details">×</button>
+                <div class="product-detail">
+                    <div class="product-image-container">
+                        <div id="modalProductImage" class="product-image-large" role="img" aria-label="Product image - click to zoom" title="Click to zoom image"></div>
+                    </div>
+                    <div class="product-info">
+                        <h2 id="modalProductName">Product Name</h2>
+                        <div class="product-meta">
+                            <span class="sku">SKU: <span id="modalProductSku">-</span></span>
+                            <span class="color">Color: <span id="modalProductColor">-</span></span>
+                        </div>
+                        <div class="price-info">
+                            <span class="price" id="modalProductPrice">£0.00</span>
+                            <span class="case-size" id="modalProductCase">per case</span>
+                        </div>
+                        <div class="product-features">
+                            <h4>Key Features</h4>
+                            <ul id="modalProductFeatures">
+                                <!-- Features will be dynamically inserted -->
+                            </ul>
+                        </div>
+                        <div class="pallet-info" id="modalPalletInfo">
+                            <span>Pallet Capacity: <span id="modalPalletCount">-</span> cases</span>
+                        </div>
+                        <div class="modal-actions">
+                            <button id="addToInquiry" class="btn btn--primary btn--full-width">Add to Inquiry List</button>
+                            <button id="requestQuote" class="btn btn--outline btn--full-width">Request Custom Quote</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Inquiry List Modal -->
+    <div id="inquiryModal" class="modal hidden" role="dialog" aria-labelledby="inquiryModalTitle">
+        <div class="modal-overlay">
+            <div class="modal-content inquiry-modal">
+                <button class="modal-close" id="closeInquiryModal" aria-label="Close inquiry list">×</button>
+                <div class="inquiry-content">
+                    <h2 id="inquiryModalTitle">Your Inquiry List</h2>
+                    <div id="inquiryList" class="inquiry-list">
+                        <p class="empty-state">No products in your inquiry list yet.</p>
+                    </div>
+                    <div class="inquiry-actions">
+                        <button id="clearInquiry" class="btn btn--outline">Clear List</button>
+                        <button id="submitInquiry" class="btn btn--primary">Submit Bulk Inquiry</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Form Modal -->
+    <div id="contactModal" class="modal hidden" role="dialog" aria-labelledby="contactModalTitle">
+        <div class="modal-overlay">
+            <div class="modal-content">
+                <button class="modal-close" id="closeContactModal" aria-label="Close contact form">×</button>
+                <div class="contact-form">
+                    <h2 id="contactModalTitle">Request Quote</h2>
+                    <p>Get personalized pricing for your business needs. Our team will respond within 24 hours.</p>
+                    <form id="quoteForm">
+                        <div class="form-group">
+                            <label class="form-label" for="companyName">Company Name *</label>
+                            <input type="text" id="companyName" name="companyName" class="form-control" required aria-required="true">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="contactName">Contact Name *</label>
+                            <input type="text" id="contactName" name="contactName" class="form-control" required aria-required="true">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" class="form-control" required aria-required="true">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" class="form-control" required aria-required="true">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="message">Requirements & Message</label>
+                            <textarea id="message" name="message" class="form-control" rows="4" placeholder="Tell us about your packaging needs, quantities, delivery requirements, etc."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn--primary btn--full-width">Send Quote Request</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Image Zoom Overlay -->
+    <div id="imageZoomOverlay" class="image-zoom-overlay hidden" role="dialog" aria-label="Zoomed product image" title="Click to close">
+        <!-- Zoomed image will be inserted here dynamically -->
+    </div>
+
+    <!-- Floating Contact Button -->
+    <button id="floatingContact" class="floating-contact" aria-label="Contact us for quote">
+        <span role="img" aria-label="Phone">📞</span>
+        <span>Contact Us</span>
+    </button>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="company-info">
+                    <h3>Master Market Limited</h3>
+                    <p>Your trusted partner for premium food packaging solutions</p>
+                    <p><small>Professional-grade products for restaurants, catering & food service</small></p>
+                </div>
+                <div class="contact-details">
+                    <h4>Get in Touch</h4>
+                    <p><strong>📞 Phone:</strong> <a href="tel:447404663604">+44 7404 663604</a></p>
+                    <p><strong>📧 Email:</strong> <a href="mailto:Marketmasters001@gmail.com">Marketmasters001@gmail.com</a></p>
+                    <p><small>Available Monday - Friday, 9 AM - 6 PM GMT</small></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p><small>&copy; 2024 Master Market Limited. Professional packaging solutions for the food service industry.</small></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,396 @@
+{
+  "Food Containers": {
+    "description": "Premium clear and black containers for professional food service",
+    "products": [
+      {
+        "name": "Chef Royale 500ml Container with Lid",
+        "sku": "22176",
+        "price": "\u00a327.00",
+        "case_size": "250 pack",
+        "color": "Clear",
+        "features": [
+          "Secure lid",
+          "Microwave safe",
+          "Professional presentation"
+        ],
+        "pallet_count": 40
+      },
+      {
+        "name": "Chef Royale 650ml Container with Lid",
+        "sku": "22177",
+        "price": "\u00a328.00",
+        "case_size": "250 pack",
+        "color": "Clear",
+        "features": [
+          "Secure lid",
+          "Microwave safe",
+          "Professional presentation"
+        ],
+        "pallet_count": 40
+      },
+      {
+        "name": "Chef Royale 750ml Container with Lid",
+        "sku": "22178",
+        "price": "\u00a330.00",
+        "case_size": "250 pack",
+        "color": "Clear",
+        "features": [
+          "Secure lid",
+          "Microwave safe",
+          "Professional presentation"
+        ],
+        "pallet_count": 40
+      },
+      {
+        "name": "Chef Royale 1000ml Container with Lid",
+        "sku": "22179",
+        "price": "\u00a332.00",
+        "case_size": "250 pack",
+        "color": "Clear",
+        "features": [
+          "Secure lid",
+          "Microwave safe",
+          "Professional presentation"
+        ],
+        "pallet_count": 40
+      },
+      {
+        "name": "RO24 Circle Black Container with Lid",
+        "sku": "21739",
+        "price": "\u00a320.00",
+        "case_size": "150 pack",
+        "color": "Black",
+        "features": [
+          "Premium black finish",
+          "Leak-proof design",
+          "Professional appearance"
+        ],
+        "pallet_count": 40
+      },
+      {
+        "name": "RE28 Rect Black Container with Lid",
+        "sku": "21740",
+        "price": "\u00a325.00",
+        "case_size": "150 pack",
+        "color": "Black",
+        "features": [
+          "Premium black finish",
+          "Rectangular shape",
+          "Secure fitting lid"
+        ],
+        "pallet_count": 40
+      },
+      {
+        "name": "RE58 Rect Black Container with Lid",
+        "sku": "21743",
+        "price": "\u00a350.00",
+        "case_size": "150 pack",
+        "color": "Black",
+        "features": [
+          "Large capacity",
+          "Premium finish",
+          "Commercial grade"
+        ],
+        "pallet_count": 40
+      }
+    ]
+  },
+  "Bagasse Eco-Friendly": {
+    "description": "100% biodegradable and compostable packaging made from sugarcane fiber",
+    "products": [
+      {
+        "name": "7\" Plate Bagasse",
+        "sku": "22490",
+        "price": "\u00a317.00",
+        "case_size": "500 pcs",
+        "color": "Natural White",
+        "features": [
+          "100% compostable",
+          "Microwave safe",
+          "Grease resistant"
+        ],
+        "pallet_count": 69
+      },
+      {
+        "name": "9\" Plate Bagasse",
+        "sku": "22491",
+        "price": "\u00a325.00",
+        "case_size": "500 pcs",
+        "color": "Natural White",
+        "features": [
+          "100% compostable",
+          "Microwave safe",
+          "Grease resistant"
+        ],
+        "pallet_count": 56
+      },
+      {
+        "name": "10\" Plate Bagasse",
+        "sku": "22492",
+        "price": "\u00a332.00",
+        "case_size": "500 pcs",
+        "color": "Natural White",
+        "features": [
+          "100% compostable",
+          "Microwave safe",
+          "Large dinner size"
+        ],
+        "pallet_count": 44
+      },
+      {
+        "name": "350ml Bowl Bagasse",
+        "sku": "22488",
+        "price": "\u00a338.00",
+        "case_size": "1000 pcs",
+        "color": "Natural White",
+        "features": [
+          "12 oz capacity",
+          "Perfect for soups",
+          "Leak resistant"
+        ],
+        "pallet_count": 42
+      },
+      {
+        "name": "500ml Bowl Bagasse",
+        "sku": "22489",
+        "price": "\u00a332.00",
+        "case_size": "750 pcs",
+        "color": "Natural White",
+        "features": [
+          "17 oz capacity",
+          "Deep bowl design",
+          "Eco-friendly"
+        ],
+        "pallet_count": null
+      },
+      {
+        "name": "800ml Clamshell Bagasse",
+        "sku": "22483",
+        "price": "\u00a321.00",
+        "case_size": "250 pcs",
+        "color": "Natural White",
+        "features": [
+          "Hinged lid design",
+          "Takeaway ready",
+          "Compostable"
+        ],
+        "pallet_count": 60
+      },
+      {
+        "name": "1000ml Clamshell Bagasse",
+        "sku": "22484",
+        "price": "\u00a322.00",
+        "case_size": "250 pcs",
+        "color": "Natural White",
+        "features": [
+          "Large capacity",
+          "Secure closure",
+          "Eco-friendly"
+        ],
+        "pallet_count": 54
+      }
+    ]
+  },
+  "Industrial Towels": {
+    "description": "High-quality centrefeed towel rolls for commercial hygiene needs",
+    "products": [
+      {
+        "name": "Hygiene Eco Centrefeed Towel Roll Blue 43m",
+        "sku": "AFH-4009",
+        "price": "\u00a35.50",
+        "case_size": "6 rolls",
+        "color": "Blue",
+        "features": [
+          "2-ply quality",
+          "43m length",
+          "Cost effective"
+        ],
+        "pallet_count": 91
+      },
+      {
+        "name": "Beta Eco Centrefeed Towel Roll Blue 50m",
+        "sku": "23134",
+        "price": "\u00a36.00",
+        "case_size": "6 rolls",
+        "color": "Blue",
+        "features": [
+          "2-ply quality",
+          "50m length",
+          "Enhanced absorbency"
+        ],
+        "pallet_count": 91
+      },
+      {
+        "name": "Hygiene Premium Centrefeed Towel Roll Blue 120m",
+        "sku": "AFH-4002",
+        "price": "\u00a310.00",
+        "case_size": "6 rolls",
+        "color": "Blue",
+        "features": [
+          "Premium 2-ply",
+          "120m length",
+          "Maximum value"
+        ],
+        "pallet_count": 84
+      },
+      {
+        "name": "Hygiene Eco Centrefeed Towel Roll White 40m",
+        "sku": "AFH-4031",
+        "price": "\u00a35.50",
+        "case_size": "6 rolls",
+        "color": "White",
+        "features": [
+          "2-ply quality",
+          "40m length",
+          "Versatile use"
+        ],
+        "pallet_count": 91
+      }
+    ]
+  },
+  "Foil Trays": {
+    "description": "Premium aluminum foil trays perfect for hot food service and catering",
+    "products": [
+      {
+        "name": "No 2 Premium Foil Tray",
+        "sku": "12188",
+        "price": "\u00a335.00",
+        "case_size": "1000 pcs",
+        "color": "Silver",
+        "features": [
+          "Heat resistant",
+          "Oven safe",
+          "Disposable convenience"
+        ],
+        "pallet_count": null
+      },
+      {
+        "name": "No 6a Premium Foil Tray",
+        "sku": "12190",
+        "price": "\u00a330.00",
+        "case_size": "500 pcs",
+        "color": "Silver",
+        "features": [
+          "Medium size",
+          "Versatile use",
+          "Professional grade"
+        ],
+        "pallet_count": null
+      },
+      {
+        "name": "No9 9x9 Deep Square Premium Foil Tray",
+        "sku": "22860",
+        "price": "\u00a332.00",
+        "case_size": "200 pcs",
+        "color": "Silver",
+        "features": [
+          "Deep dish design",
+          "Square shape",
+          "Large capacity"
+        ],
+        "pallet_count": null
+      },
+      {
+        "name": "No9 9x9 Shallow Square Premium Foil Tray",
+        "sku": "22979",
+        "price": "\u00a330.00",
+        "case_size": "200 pcs",
+        "color": "Silver",
+        "features": [
+          "Shallow design",
+          "Perfect for appetizers",
+          "Professional presentation"
+        ],
+        "pallet_count": null
+      }
+    ]
+  },
+  "Sauce Cups": {
+    "description": "Convenient portion control containers with secure hinge lids",
+    "products": [
+      {
+        "name": "Delipots 1oz Hinge Plastic Sauce Pots",
+        "sku": "21309",
+        "price": "\u00a340.00",
+        "case_size": "1000 pcs",
+        "color": "Clear",
+        "features": [
+          "1oz capacity",
+          "Hinge lid design",
+          "Portion control"
+        ],
+        "pallet_count": null
+      },
+      {
+        "name": "Delipots 2oz Hinge Plastic Sauce Pots",
+        "sku": "21776",
+        "price": "\u00a318.00",
+        "case_size": "1000 pcs",
+        "color": "Clear",
+        "features": [
+          "2oz capacity",
+          "Secure closure",
+          "Cost effective"
+        ],
+        "pallet_count": null
+      },
+      {
+        "name": "Delipots 4oz Hinge Plastic Sauce Pots",
+        "sku": "21311",
+        "price": "\u00a328.00",
+        "case_size": "1000 pcs",
+        "color": "Clear",
+        "features": [
+          "4oz capacity",
+          "Large size",
+          "Multi-purpose use"
+        ],
+        "pallet_count": null
+      }
+    ]
+  },
+  "Paper Bags": {
+    "description": "Eco-friendly kraft paper bags for takeaway and retail use",
+    "products": [
+      {
+        "name": "SOS Medium Internal Craft Brown Handle Bags",
+        "sku": "12285",
+        "price": "\u00a322.00",
+        "case_size": "Various",
+        "color": "Brown",
+        "features": [
+          "Handle design",
+          "Medium size",
+          "Sturdy construction"
+        ],
+        "pallet_count": null
+      },
+      {
+        "name": "SOS Large Brown Paper Bag 28x17x29cm",
+        "sku": "22339",
+        "price": "\u00a322.00",
+        "case_size": "250 pcs",
+        "color": "Brown",
+        "features": [
+          "Large capacity",
+          "70gr weight",
+          "Professional quality"
+        ],
+        "pallet_count": 64
+      },
+      {
+        "name": "SOS XL Brown Paper Bag 32x22x26cm",
+        "sku": "22338",
+        "price": "\u00a322.00",
+        "case_size": "150 pcs",
+        "color": "Brown",
+        "features": [
+          "Extra large",
+          "Heavy duty",
+          "Bulk orders"
+        ],
+        "pallet_count": null
+      }
+    ]
+  }
+}
